@@ -1,6 +1,6 @@
-# Garmin San Silvestre uploader
+# Garmin Training Sessions Uploader
 
-Converts `data/sesiones_san_silvestre.json` into structured Garmin Connect running workouts using `garminconnect` 0.3.21. Python 3.10+ is recommended.
+Converts `data/training-plan.json` into structured Garmin Connect running workouts using `garminconnect` 0.3.21. Python 3.10+ is recommended.
 
 ```powershell
 python -m pip install -r requirements.txt
