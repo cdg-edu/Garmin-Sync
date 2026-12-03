@@ -1,0 +1,459 @@
+{
+ "version": 1,
+ "unidades": {
+  "duracion_s": "segundos",
+  "distancia_m": "metros",
+  "ritmo_s_km": "segundos por km; min = más rápido"
+ },
+ "sesiones": [
+  {
+   "id": "sso-2026-12-05",
+   "fecha": "2026-12-05",
+   "deporte": "running",
+   "nombre": "SSO 40' suaves",
+   "pasos": [
+    {
+     "tipo": "carrera",
+     "duracion_s": 2400,
+     "ritmo_s_km": {
+      "min": 310,
+      "max": 340
+     }
+    }
+   ]
+  },
+  {
+   "id": "sso-2026-12-06",
+   "fecha": "2026-12-06",
+   "deporte": "running",
+   "nombre": "SSO 50' suaves",
+   "pasos": [
+    {
+     "tipo": "carrera",
+     "duracion_s": 3000,
+     "ritmo_s_km": {
+      "min": 310,
+      "max": 340
+     }
+    }
+   ]
+  },
+  {
+   "id": "sso-2026-12-09",
+   "fecha": "2026-12-09",
+   "deporte": "running",
+   "nombre": "SSO Cuestas 8x30s",
+   "pasos": [
+    {
+     "tipo": "calentamiento",
+     "duracion_s": 900,
+     "ritmo_s_km": {
+      "min": 310,
+      "max": 340
+     }
+    },
+    {
+     "tipo": "repetir",
+     "veces": 8,
+     "pasos": [
+      {
+       "tipo": "intervalo",
+       "duracion_s": 30,
+       "nota": "en cuesta, por esfuerzo"
+      },
+      {
+       "tipo": "recuperacion",
+       "duracion_s": 90
+      }
+     ]
+    },
+    {
+     "tipo": "vuelta_calma",
+     "duracion_s": 540,
+     "ritmo_s_km": {
+      "min": 310,
+      "max": 340
+     }
+    }
+   ]
+  },
+  {
+   "id": "sso-2026-12-11",
+   "fecha": "2026-12-11",
+   "deporte": "running",
+   "nombre": "SSO Suave + 6 rectas",
+   "pasos": [
+    {
+     "tipo": "carrera",
+     "duracion_s": 2520,
+     "ritmo_s_km": {
+      "min": 310,
+      "max": 340
+     }
+    },
+    {
+     "tipo": "repetir",
+     "veces": 6,
+     "pasos": [
+      {
+       "tipo": "intervalo",
+       "duracion_s": 20,
+       "nota": "recta progresiva"
+      },
+      {
+       "tipo": "recuperacion",
+       "duracion_s": 60
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sso-2026-12-12",
+   "fecha": "2026-12-12",
+   "deporte": "running",
+   "nombre": "SSO 40' suaves",
+   "pasos": [
+    {
+     "tipo": "carrera",
+     "duracion_s": 2400,
+     "ritmo_s_km": {
+      "min": 310,
+      "max": 340
+     }
+    }
+   ]
+  },
+  {
+   "id": "sso-2026-12-13",
+   "fecha": "2026-12-13",
+   "deporte": "running",
+   "nombre": "SSO 12 km suaves",
+   "pasos": [
+    {
+     "tipo": "carrera",
+     "distancia_m": 12000,
+     "ritmo_s_km": {
+      "min": 310,
+      "max": 340
+     }
+    }
+   ]
+  },
+  {
+   "id": "sso-2026-12-16",
+   "fecha": "2026-12-16",
+   "deporte": "running",
+   "nombre": "SSO Cuestas 8x60s",
+   "pasos": [
+    {
+     "tipo": "calentamiento",
+     "duracion_s": 900,
+     "ritmo_s_km": {
+      "min": 310,
+      "max": 340
+     }
+    },
+    {
+     "tipo": "repetir",
+     "veces": 8,
+     "pasos": [
+      {
+       "tipo": "intervalo",
+       "duracion_s": 60,
+       "nota": "en cuesta, por esfuerzo"
+      },
+      {
+       "tipo": "recuperacion",
+       "duracion_s": 90
+      }
+     ]
+    },
+    {
+     "tipo": "vuelta_calma",
+     "duracion_s": 300,
+     "ritmo_s_km": {
+      "min": 310,
+      "max": 340
+     }
+    }
+   ]
+  },
+  {
+   "id": "sso-2026-12-18",
+   "fecha": "2026-12-18",
+   "deporte": "running",
+   "nombre": "SSO Control 5x1000",
+   "pasos": [
+    {
+     "tipo": "calentamiento",
+     "duracion_s": 900,
+     "ritmo_s_km": {
+      "min": 310,
+      "max": 340
+     }
+    },
+    {
+     "tipo": "repetir",
+     "veces": 5,
+     "pasos": [
+      {
+       "tipo": "intervalo",
+       "distancia_m": 1000,
+       "ritmo_s_km": {
+        "min": 230,
+        "max": 235
+       }
+      },
+      {
+       "tipo": "recuperacion",
+       "duracion_s": 120
+      }
+     ]
+    },
+    {
+     "tipo": "vuelta_calma",
+     "duracion_s": 600,
+     "ritmo_s_km": {
+      "min": 310,
+      "max": 340
+     }
+    }
+   ]
+  },
+  {
+   "id": "sso-2026-12-19",
+   "fecha": "2026-12-19",
+   "deporte": "running",
+   "nombre": "SSO 40' suaves",
+   "pasos": [
+    {
+     "tipo": "carrera",
+     "duracion_s": 2400,
+     "ritmo_s_km": {
+      "min": 310,
+      "max": 340
+     }
+    }
+   ]
+  },
+  {
+   "id": "sso-2026-12-20",
+   "fecha": "2026-12-20",
+   "deporte": "running",
+   "nombre": "SSO 14 km, 3 finales a umbral",
+   "pasos": [
+    {
+     "tipo": "carrera",
+     "distancia_m": 11000,
+     "ritmo_s_km": {
+      "min": 310,
+      "max": 340
+     }
+    },
+    {
+     "tipo": "intervalo",
+     "distancia_m": 3000,
+     "ritmo_s_km": {
+      "min": 248,
+      "max": 255
+     }
+    }
+   ]
+  },
+  {
+   "id": "sso-2026-12-23",
+   "fecha": "2026-12-23",
+   "deporte": "running",
+   "nombre": "SSO 8x400",
+   "pasos": [
+    {
+     "tipo": "calentamiento",
+     "duracion_s": 720,
+     "ritmo_s_km": {
+      "min": 310,
+      "max": 340
+     }
+    },
+    {
+     "tipo": "repetir",
+     "veces": 8,
+     "pasos": [
+      {
+       "tipo": "intervalo",
+       "distancia_m": 400,
+       "ritmo_s_km": {
+        "min": 218,
+        "max": 222
+       }
+      },
+      {
+       "tipo": "recuperacion",
+       "duracion_s": 75
+      }
+     ]
+    },
+    {
+     "tipo": "vuelta_calma",
+     "duracion_s": 360,
+     "ritmo_s_km": {
+      "min": 310,
+      "max": 340
+     }
+    }
+   ]
+  },
+  {
+   "id": "sso-2026-12-25",
+   "fecha": "2026-12-25",
+   "deporte": "running",
+   "nombre": "SSO 4x(1 km + cuesta)",
+   "pasos": [
+    {
+     "tipo": "calentamiento",
+     "duracion_s": 900,
+     "ritmo_s_km": {
+      "min": 310,
+      "max": 340
+     }
+    },
+    {
+     "tipo": "repetir",
+     "veces": 4,
+     "pasos": [
+      {
+       "tipo": "intervalo",
+       "distancia_m": 1000,
+       "ritmo_s_km": {
+        "min": 226,
+        "max": 230
+       }
+      },
+      {
+       "tipo": "intervalo",
+       "duracion_s": 45,
+       "nota": "en cuesta, por esfuerzo"
+      },
+      {
+       "tipo": "recuperacion",
+       "duracion_s": 180
+      }
+     ]
+    },
+    {
+     "tipo": "vuelta_calma",
+     "duracion_s": 480,
+     "ritmo_s_km": {
+      "min": 310,
+      "max": 340
+     }
+    }
+   ]
+  },
+  {
+   "id": "sso-2026-12-26",
+   "fecha": "2026-12-26",
+   "deporte": "running",
+   "nombre": "SSO 35' suaves",
+   "pasos": [
+    {
+     "tipo": "carrera",
+     "duracion_s": 2100,
+     "ritmo_s_km": {
+      "min": 310,
+      "max": 340
+     }
+    }
+   ]
+  },
+  {
+   "id": "sso-2026-12-27",
+   "fecha": "2026-12-27",
+   "deporte": "running",
+   "nombre": "SSO 12 km suaves",
+   "pasos": [
+    {
+     "tipo": "carrera",
+     "distancia_m": 12000,
+     "ritmo_s_km": {
+      "min": 310,
+      "max": 340
+     }
+    }
+   ]
+  },
+  {
+   "id": "sso-2026-12-28",
+   "fecha": "2026-12-28",
+   "deporte": "running",
+   "nombre": "SSO 5x400 ritmo carrera",
+   "pasos": [
+    {
+     "tipo": "calentamiento",
+     "duracion_s": 900,
+     "ritmo_s_km": {
+      "min": 310,
+      "max": 340
+     }
+    },
+    {
+     "tipo": "repetir",
+     "veces": 5,
+     "pasos": [
+      {
+       "tipo": "intervalo",
+       "distancia_m": 400,
+       "ritmo_s_km": {
+        "min": 226,
+        "max": 230
+       }
+      },
+      {
+       "tipo": "recuperacion",
+       "duracion_s": 90
+      }
+     ]
+    },
+    {
+     "tipo": "vuelta_calma",
+     "duracion_s": 300,
+     "ritmo_s_km": {
+      "min": 310,
+      "max": 340
+     }
+    }
+   ]
+  },
+  {
+   "id": "sso-2026-12-30",
+   "fecha": "2026-12-30",
+   "deporte": "running",
+   "nombre": "SSO Activación",
+   "pasos": [
+    {
+     "tipo": "carrera",
+     "duracion_s": 960,
+     "ritmo_s_km": {
+      "min": 310,
+      "max": 340
+     }
+    },
+    {
+     "tipo": "repetir",
+     "veces": 4,
+     "pasos": [
+      {
+       "tipo": "intervalo",
+       "duracion_s": 20,
+       "nota": "recta progresiva"
+      },
+      {
+       "tipo": "recuperacion",
+       "duracion_s": 60
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
